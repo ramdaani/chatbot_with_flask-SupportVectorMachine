@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot by Ramdani</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Chat Informasi Hukum by Ramdani</h2>
+            <p>Tanya seputar rekening dibekukan, pajak seller e-commerce, atau tanah terbengkalai bisa diambil negara.</p>
+        </div>
+        <div class="chat-box" id="chat-box">
+            <div class="message bot-message">
+                Halo! Ada yang bisa saya bantu hari ini?
+            </div>
+        </div>
+        <div class="chat-input">
+            <textarea id="user-input" placeholder="Ketik pertanyaan Anda di sini..." rows="3"></textarea>
+            <button id="send-button">Kirim</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

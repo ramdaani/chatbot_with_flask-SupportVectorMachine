@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.chat-header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.chat-header h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.8em;
+}
+
+.chat-header p {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+.chat-box {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    max-height: 400px; /* Batasi tinggi kotak chat */
+    background-color: #e9eef2;
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    max-width: 75%;
+    word-wrap: break-word;
+    font-size: 0.95em;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.user-message {
+    background-color: #dcf8c6; /* Hijau muda */
+    align-self: flex-end;
+    margin-left: auto; /* Dorong ke kanan */
+    border-bottom-right-radius: 4px; /* Sudut sedikit melengkung */
+}
+
+.bot-message {
+    background-color: #ffffff;
+    align-self: flex-start;
+    margin-right: auto; /* Dorong ke kiri */
+    border-bottom-left-radius: 4px; /* Sudut sedikit melengkung */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.chat-input {
+    display: flex;
+    padding: 20px;
+    border-top: 1px solid #eee;
+    background-color: #fcfcfc;
+}
+
+.chat-input textarea { /* Mengubah 'input' menjadi 'textarea' */
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Mengubah dari 25px karena textarea multiline lebih cocok dengan sudut sedikit melengkung */
+    font-size: 1em;
+    margin-right: 10px;
+    outline: none;
+    resize: vertical; /* Memungkinkan user untuk mengubah ukuran textarea secara vertikal */
+    min-height: 40px; /* Tinggi minimum textarea */
+    max-height: 150px; /* Tinggi maksimum textarea saat di-resize */
+    overflow-y: auto; /* Munculkan scrollbar jika teks melebihi max-height */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chat-input textarea:focus { /* Mengubah 'input' menjadi 'textarea' */
+    border-color: #4CAF50;
+}
+.chat-input input:focus {
+    border-color: #4CAF50;
+}
+
+.chat-input button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.chat-input button:hover {
+    background-color: #45a049;
+    transform: translateY(-1px);
+}
